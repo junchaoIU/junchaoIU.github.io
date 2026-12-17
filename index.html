@@ -821,7 +821,7 @@
       </li>
       <li>
         <strong>Efficient and Controllable LLM Tuning &amp; Reasoning</strong>: Focusing on efficient, controllable, and explainable LLM post-training and reasoning,
-        I proposed a neuron-aware instruction tuning framework <a href="https://openreview.net/forum?id=uq6UWRgzMr" target="_blank">[ICLR'26]</a>, and extended this line with neuron-guided fine-tuning for efficient alignment <a href="#">[EMNLP'26]</a>. Collaboratively, I investigated internal reasoning mechanisms of LLMs,
+        I proposed a neuron-aware instruction tuning framework <a href="https://openreview.net/forum?id=uq6UWRgzMr" target="_blank">[ICLR'26]</a>, extended this line with neuron-guided fine-tuning for efficient alignment <a href="#">[EMNLP'26]</a>, and conducted a unified empirical study on sparse fine-tuning <a href="https://openreview.net/forum?id=LMosxcPHLj" target="_blank">[ICLR'27]</a>. Collaboratively, I investigated internal reasoning mechanisms of LLMs,
         including &quot;aha moments&quot; in complex problem-solving <a href="https://arxiv.org/abs/2504.02956" target="_blank">[TACL'26]</a> and COT monitorability in LRMs <a href="https://arxiv.org/abs/2506.19492" target="_blank">[arXiv'25]</a>,
         to enhance model trustworthiness.
       </li>
@@ -838,6 +838,7 @@
     <!-- ── News ── -->
     <h2 class="section-title" id="news">News</h2>
     <ul class="modern-list">
+      <li><span class="modern-list-date">2026-12-17</span><span class="modern-list-content">One paper accepted by <strong>ICLR 2027</strong> as Co-first author: <em>Understanding Sparse Fine-Tuning</em>.</span></li>
       <li><span class="modern-list-date">2026-11-13</span><span class="modern-list-content">One paper accepted by <strong>EACL</strong>: <em>ReconPotBench</em>.</span></li>
       <li><span class="modern-list-date">2026-10-26</span><span class="modern-list-content">Our workshop <em>AIGCTrustDetect</em> has been accepted and will be held at <strong>COLING 2027</strong>. Welcome to submit your relevant work or participate in our shared task — see <a href="https://nlp2ct.github.io/COLING-2027-Workshop-AIGCTrustDetect" target="_blank">details</a>.</span></li>
       <li><span class="modern-list-date">2026-08-29</span><span class="modern-list-content">One paper accepted by <strong>TACL</strong>: <em>Understanding Aha Moments</em>.</span></li>
@@ -872,6 +873,25 @@
 
     <div id="published-papers">
 	
+	<!-- ICLR 2027 Understanding Sparse Fine-Tuning (Co-First) -->
+      <article class="paper-card" data-selected="true" data-year="2027" data-author-rank="2">
+        <div class="paper-image-container">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120'%3E%3Crect fill='%23e9d5ff' width='200' height='120'/%3E%3Ctext x='100' y='66' text-anchor='middle' fill='%237c3aed' font-size='16' font-weight='bold' font-family='serif'%3EICLR 2027%3C/text%3E%3C/svg%3E" alt="Understanding Sparse Fine-Tuning">
+        </div>
+        <div class="paper-content">
+          <div class="paper-title">Understanding Sparse Fine-Tuning: Lessons and Insights from a Unified Empirical Study</div>
+          <div class="paper-authors">Zeyu Wu*, <strong>Junchao Wu</strong>* (Co-First), Shudong Liu, Guanhua Chen, Yutong Yao, Xin Chen, Lidia S. Chao, Derek F. Wong†</div>
+          <div class="paper-meta">
+            <span class="conf-badge">ICLR 2027</span>
+            <span class="ccf-badge">CCF-A</span>
+          </div>
+          <div class="paper-links">
+            <a href="https://openreview.net/forum?id=LMosxcPHLj" target="_blank" class="paper-btn paper-btn-primary">Paper</a>
+            <a href="#" class="paper-btn paper-btn-secondary">Code</a>
+          </div>
+        </div>
+      </article>
+
 	<!-- ACL 2026 DetectRL-X -->
       <article class="paper-card" data-selected="true" data-year="2026" data-author-rank="1">
         <div class="paper-image-container">
@@ -1734,6 +1754,7 @@ var catMap = {
     "UniRRM: Unified Reasoning Reward Models Across Languages and Evaluation Paradigms": "mt",
     "Understanding and Mitigating Political Stance Cross-topic Generalization in Large Language Models": "explainability",
     "Neuron-Guided Fine-Tuning: Unlocking Efficient Alignment Mechanisms for Large Language Models": "tuning",
+    "Understanding Sparse Fine-Tuning: Lessons and Insights from a Unified Empirical Study": "tuning",
     "IndicDetect: Evaluating Cross-Lingual LLM-Generated Text Detection for Hindi, Telugu, and Tamil": "detection",
     "Seeing the Poem: Image-Semantic Detection of AI-Generated Modern Chinese Poetry with MLLMs": "detection",
     "Before the Arrest: Benchmarking LLMs on Criminal Profiling from Incomplete Evidence": "other",
@@ -1898,6 +1919,7 @@ async function loadCitationStats() {
       "Human-in-the-loop Machine Translation with Large Language Model": 47,
       "The Canton Canon Digital Library Based on Knowledge Graph": 4,
       "Neuron-Guided Fine-Tuning: Unlocking Efficient Alignment Mechanisms for Large Language Models": 0,
+      "Understanding Sparse Fine-Tuning: Lessons and Insights from a Unified Empirical Study": 0,
       "IndicDetect: Evaluating Cross-Lingual LLM-Generated Text Detection for Hindi, Telugu, and Tamil": 0,
       "Seeing the Poem: Image-Semantic Detection of AI-Generated Modern Chinese Poetry with MLLMs": 0,
       "Before the Arrest: Benchmarking LLMs on Criminal Profiling from Incomplete Evidence": 0,
